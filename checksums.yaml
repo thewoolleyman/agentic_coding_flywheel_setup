@@ -1,4 +1,4 @@
-# checksums.yaml - Auto-generated 2026-12-01T04:15:29+00:00
+# checksums.yaml - Auto-generated 2026-12-01T20:13:39+00:00
 # Run: ./scripts/lib/security.sh --update-checksums
 
 installers:
@@ -36,7 +36,7 @@ installers:
 
   uv:
     url: "https://astral.sh/uv/install.sh"
-    sha256: "51781aafe6950cc659f79873e1bdca55fbb9da6e0ef650bf98093a0f0aaaf453"
+    sha256: "0e5f1c9f3929544fd8a1efd1f4db7a181788c180deefdbbf32e84fafcd9eef81"
 
   ntm:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/ntm/main/install.sh"
