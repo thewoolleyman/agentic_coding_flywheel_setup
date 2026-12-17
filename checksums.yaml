@@ -1,4 +1,4 @@
-# checksums.yaml - Auto-generated 2026-12-16T22:07:56+00:00
+# checksums.yaml - Auto-generated 2026-12-17T14:08:32+00:00
 # Run: ./scripts/lib/security.sh --update-checksums
 
 installers:
@@ -68,7 +68,7 @@ installers:
 
   rust:
     url: "https://sh.rustup.rs"
-    sha256: "d890e2fef6fa991b19cde2e608199bc1dca4e37f41f884edf8849ff693048de6"
+    sha256: "ebecdaf415e016c8f33721c5f8fddcd6bfb50e35a571113ff581baa9de4283a1"
 
   bv:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/beads_viewer/main/install.sh"
