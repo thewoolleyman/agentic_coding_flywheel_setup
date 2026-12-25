@@ -1,14 +1,14 @@
-# checksums.yaml - Auto-generated 2026-12-24T10:08:43+00:00
+# checksums.yaml - Auto-generated 2026-12-25T14:08:43+00:00
 # Run: ./scripts/lib/security.sh --update-checksums
 
 installers:
   zoxide:
     url: "https://raw.githubusercontent.com/ajeetdsouza/zoxide/main/install.sh"
-    sha256: "0c25aed6cce9d56ee0596c9a5df8cbe99ffd0f7a7054de0262234dd268b61404"
+    sha256: "FETCH_FAILED"
 
   giil:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/giil/main/install.sh"
-    sha256: "7b9f886b42c593288978983490363c2e3d49ef908903fbd4bd9b25a7187fe63a"
+    sha256: "FETCH_FAILED"
 
   cass:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/coding_agent_session_search/main/install.sh"
@@ -16,11 +16,11 @@ installers:
 
   mcp_agent_mail:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/mcp_agent_mail/main/scripts/install.sh"
-    sha256: "98b662dd5f40b8a3909f70f30c93c6e509aad00f01203c8b1e48fa4f02e88fbc"
+    sha256: "FETCH_FAILED"
 
   dcg:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/destructive_command_guard/main/install.sh"
-    sha256: "055b7c97c9add6184cbd8d2e2d512ba8d9722a78f655290d59946f7275e59742"
+    sha256: "FETCH_FAILED"
 
   claude:
     url: "https://claude.ai/install.sh"
